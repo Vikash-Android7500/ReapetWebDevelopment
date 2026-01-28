@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Semantic Layout</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f4f4f4;
+    }
+
+    header, nav, footer {
+      background: #7bdd80;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+    }
+
+    main {
+      display: grid;
+      grid-template-columns: 3fr 1fr;
+      gap: 15px;
+      padding: 15px;
+    }
+
+    section, article, aside {
+      background: #fff;
+      padding: 15px;
+      border: 1px solid #ccc;
+    }
+
+    section {
+      margin-bottom: 15px;
+    }
+
+    footer {
+      margin-top: 10px;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      main {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>&lt;header&gt;</h1>
+  </header>
+
+  <nav>
+    <p>&lt;nav&gt;</p>
+  </nav>
+
+  <main>
+    <div>
+      <section>
+        <h2>&lt;section&gt;</h2>
+        <p>Section content</p>
+      </section>
+
+      <article>
+        <h2>&lt;article&gt;</h2>
+        <p>Article content</p>
+      </article>
+    </div>
+
+    <aside>
+      <h2>&lt;aside&gt;</h2>
+      <p>Sidebar content</p>
+    </aside>
+  </main>
+
+  <footer>
+    <p>&lt;footer&gt;</p>
+  </footer>
+
+</body>
+</html>
