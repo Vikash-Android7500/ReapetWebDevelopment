@@ -1,0 +1,45 @@
+*,
+*::before,
+*::after {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+:root {
+    --background: orange;
+    --TextColor: rgb(51, 51, 51);
+    --borderColor: rgb(94, 211, 99);
+}
+
+.wrapper {
+    height: auto;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.contaner {
+    height: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-basis: 100%;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.header {
+    width: 100%;
+    height: 128px;
+    text-align: center;
+    font-size: xx-large;
+    background-color: var(--background);
+    color: var(--TextColor);
+}
+
+.footer {
+    width: 100%;
+    height: 64px;
+    text-align: center;
+    background-color: var(--borderColor);
+}
